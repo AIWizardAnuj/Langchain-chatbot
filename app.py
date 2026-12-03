@@ -50,7 +50,7 @@ PROVIDERS: dict[str, dict[str, Any]] = {
     },
     "Groq": {
         "env_var": "GROQ_API_KEY",
-        "models": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "gpt-oss-120b"],
+        "models": ["llama-3.3-70b-versatile", "llama-3.1-8b-instant", "groq:openai/gpt-oss-120b"],
     },
 }
 
